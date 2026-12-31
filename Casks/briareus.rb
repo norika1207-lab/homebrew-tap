@@ -1,6 +1,6 @@
 cask "briareus" do
-  version "1.2.0"
-  sha256 "bf22e3ecdc932b8c9675f97bfa94702616b8776c2ec7bd3dd1e2a00e685cfda0"
+  version "1.3.0"
+  sha256 "450bb44d5114bde352c48166d523877aec43d88b0ef1a0a6daaac1b323574729"
 
   url "https://briareus.argonixy.com/download/Briareus-#{version}.dmg"
   name "Briareus"
